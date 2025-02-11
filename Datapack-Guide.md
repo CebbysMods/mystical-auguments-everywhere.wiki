@@ -73,30 +73,47 @@ This would enable any item in the `#mymod:axe_items` item tag to have `tool|weap
 ## Default Datapack
 By default, the mod comes with a preconfigured data map and several tags to easily append augmentable items. No need to touch the `data/mysticalaugments/datamaps/item/item_augment_types.json`, items can be configured by adding them to the appropriate tags:
 
-### Axe Like `( tool | weapon | axe )`
+### Axe Like
+> `( tool | weapon | axe )`
+>
 > 🏷️: `data/mysticalaugments/tags/item/mystical_augment_axe_like.json`
 
-### Pickaxe Like `( tool | pickaxe )`
+### Pickaxe Like
+> `( tool | pickaxe )`
+>
 > 🏷️: `data/mysticalaugments/tags/item/mystical_augment_pickaxe_like.json`
 
-### Hoe Like `( tool | hoe )`
+### Hoe Like
+> `( tool | hoe )`
+>
 > 🏷️: `data/mysticalaugments/tags/item/mystical_augment_hoe_like.json`
 
-### Shovel Like `( tool | shovel )`
+### Shovel Like
+> `( tool | shovel )`
+>
 > 🏷️: `data/mysticalaugments/tags/item/mystical_augment_shovel_like.json`
 
-### Sword Like `( weapon | sword )`
+### Sword Like
+> `( weapon | sword )`
+>
 > 🏷️: `data/mysticalaugments/tags/item/mystical_augment_sword_like.json`
 
-### Helmet Like `( armor | helmet )`
+### Helmet Like
+> `( armor | helmet )`
+>
 > 🏷️: `data/mysticalaugments/tags/item/mystical_augment_helmet_like.json`
 
-### Chestplate Like `( armor | chestplate )`
+### Chestplate Like
+> `( armor | chestplate )`
+>
 > 🏷️: `data/mysticalaugments/tags/item/mystical_augment_chestplate_like.json`
 
-### Leggings Like `( armor | leggings )`
+### Leggings Like
+> `( armor | leggings )`
+>
 > 🏷️: `data/mysticalaugments/tags/item/mystical_augment_leggings_like.json`
 
-### Boots Like `( armor | boots )`
+### Boots Like
+> `( armor | boots )`
+>
 > 🏷️: `data/mysticalaugments/tags/item/mystical_augment_boots_like.json`
-
