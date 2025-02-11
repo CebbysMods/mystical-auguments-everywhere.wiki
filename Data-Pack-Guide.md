@@ -45,7 +45,27 @@ Where:
   * `shovel` → Augment that can be attached to a shovel
   * `sword` → Augment that can be attached to a sword
 
-
+### Example For Item Augmentation Data Map
+So with the information above, an example for the data map enabling augments for axe items, assuming item tag `#mymod:axe_items` exists, would be:
+```json
+{
+  "values": {
+    "#mymod:axe_items": {
+      "value": [
+        {
+          "name": "tool"
+        },
+        {
+          "name": "weapon"
+        },
+        {
+          "name": "axe"
+        }
+      ]
+    }
+  }
+}
+```
 
 ## Engraveable Tool
 
