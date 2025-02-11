@@ -1,5 +1,7 @@
 ## Item Augmentation Data Map
 > 📄: [Data Maps | NeoForge](https://docs.neoforged.net/docs/resources/server/datamaps/)
+>
+> 📄: [Upgrading Essence Gear](https://blakesmods.com/wiki/mysticalagriculture/guides/upgrading-essence-gear) 
 
 Mod determines whether to allow augmentation for the item based on the data attached to it.
 > 🏷️: `data/mysticalaugments/datamaps/item/item_augment_types.json`
@@ -66,31 +68,35 @@ So with the information above, an example for the data map enabling augments for
   }
 }
 ```
+This would enable any item in the `#mymod:axe_items` item tag to have `tool|weapon|axe` augments applied in the [Tinkering Table](https://blakesmods.com/wiki/mysticalagriculture/guides/upgrading-essence-gear)
 
-## Engraveable Tool
+## Default Datapack
+By default, the mod comes with a preconfigured data map and several tags to easily append augmentable items. No need to touch the `data/mysticalaugments/datamaps/item/item_augment_types.json`, items can be configured by adding them to the appropriate tags:
 
-### Axe Like
-> 🏷️: Tag path : `data/mysticalaugments/tags/item/mystical_augment_axe_like.json`
+### Axe Like `( tool | weapon | axe )`
+> 🏷️: `data/mysticalaugments/tags/item/mystical_augment_axe_like.json`
 
-### Pickaxe Like
-> 🏷️: Tag path : `data/mysticalaugments/tags/item/mystical_augment_pickaxe_like.json`
+### Pickaxe Like `( tool | pickaxe )`
+> 🏷️: `data/mysticalaugments/tags/item/mystical_augment_pickaxe_like.json`
 
-### Hoe Like
-> 🏷️: Tag path : `data/mysticalaugments/tags/item/mystical_augment_hoe_like.json`
+### Hoe Like `( tool | hoe )`
+> 🏷️: `data/mysticalaugments/tags/item/mystical_augment_hoe_like.json`
 
-### Shovel Like
-> 🏷️: Tag path : `data/mysticalaugments/tags/item/mystical_augment_shovel_like.json`
+### Shovel Like `( tool | shovel )`
+> 🏷️: `data/mysticalaugments/tags/item/mystical_augment_shovel_like.json`
 
-### Sword Like
-> 🏷️: Tag path : `data/mysticalaugments/tags/item/mystical_augment_sword_like.json`
+### Sword Like `( weapon | sword )`
+> 🏷️: `data/mysticalaugments/tags/item/mystical_augment_sword_like.json`
 
-## Engraveable Armor
+### Helmet Like `( armor | helmet )`
+> 🏷️: `data/mysticalaugments/tags/item/mystical_augment_helmet_like.json`
 
-### Helmet Like
+### Chestplate Like `( armor | chestplate )`
+> 🏷️: `data/mysticalaugments/tags/item/mystical_augment_chestplate_like.json`
 
-### Chestplate Like
+### Leggings Like `( armor | leggings )`
+> 🏷️: `data/mysticalaugments/tags/item/mystical_augment_leggings_like.json`
 
-### Leggings Like
-
-### Boots Like
+### Boots Like `( armor | boots )`
+> 🏷️: `data/mysticalaugments/tags/item/mystical_augment_boots_like.json`
 
